@@ -677,6 +677,7 @@ class ExpectedInsertAndSearchCostAccumulator : public StatAccumulator {
 // https://stackoverflow.com/questions/364985/algorithm-for-finding-the-smallest-power-of-two-thats-greater-or-equal-to-a-giv
 inline int pow_2_round_up(int x) {
   --x;
+  if (x < 0) return 1;
   x |= x >> 1;
   x |= x >> 2;
   x |= x >> 4;
